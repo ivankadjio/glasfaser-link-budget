@@ -1,0 +1,13 @@
+haushalt_id,faser_laenge_km,splitter,stecker_anzahl,spleiss_anzahl
+Haus_01,1.2,32,4,6
+Haus_02,2.5,32,4,6
+Haus_03,3.8,32,4,8
+Haus_04,5.0,32,4,6
+Haus_05,6.4,32,6,8
+Haus_06,7.9,32,4,10
+Haus_07,9.5,32,6,10
+Haus_08,11.0,32,4,12
+Haus_09,13.5,32,6,12
+Haus_10,18.0,32,4,6
+Haus_11,,32,4,6
+Haus_03,4.1,32,4,6
